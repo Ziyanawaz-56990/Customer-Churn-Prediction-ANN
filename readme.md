@@ -82,6 +82,21 @@ The model's performance is explored through classification and visualisation tec
 
 Refer to the Jupyter Notebook for the implementation and actual evaluation results.
 
+## Perceptron Visualization
+
+The following visualization demonstrates how a Perceptron
+classifies data points into two classes using a linear
+decision boundary.
+
+- Blue points: Class 0
+- Red points: Class 1
+- Green line: Decision Boundary
+
+![Perceptron Decision Boundary](perceptron_plot.png.png)
+
+The visualization was generated using Python, NumPy,
+Matplotlib, and Scikit-learn.
+
 ## 8. Repository Structure
 
 ```text
