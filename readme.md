@@ -157,4 +157,4 @@ International Institute of Information Technology, Bhubaneswar
 
 ---
 
-*Developed as a machine learning learning project to explore Artificial Neural Networks and their application to binary classification.*s
+*Developed as a machine learning learning project to explore Artificial Neural Networks and their application to binary classification.*
